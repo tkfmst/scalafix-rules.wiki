@@ -9,9 +9,9 @@
 Scalametaが提供する、`SyntacticDocument`, `SemanticDocument`に対する `collect` などの走査は、深さ優先で全てのノードを走査する
 
 - 走査順序
-    - <img width="25%" src="https://github.com/tkfmst/scalafix-rules/assets/8873008/6a43c442-f7ce-474f-b2da-b158fd115a0b" alt="Depth-first-tree" /> [出典](#license1)
+    - <img width="25%" src="https://github.com/tkfmst/scalafix-rules/assets/8873008/6a43c442-f7ce-474f-b2da-b158fd115a0b" alt="Depth-first-tree" /> <a href="#license1">出典</a>
 - 走査イメージ
-    - <img width="20%" src="https://github.com/tkfmst/scalafix-rules/assets/8873008/4a11de90-6a62-43a6-b8e5-c42918789204" alt="Depthfirst" /> [出典](#license2)
+    - <img width="20%" src="https://github.com/tkfmst/scalafix-rules/assets/8873008/4a11de90-6a62-43a6-b8e5-c42918789204" alt="Depthfirst" /> <a href="#license2">出典</a>
 
 ## 出典
 
