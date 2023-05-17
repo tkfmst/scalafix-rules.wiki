@@ -6,10 +6,22 @@
 
 ## scalmetaによるASTの走査
 
-Scalametaが提供する、`SyntacticDocument`, `SemanticDocument`に対する `collect` などの走査は深さ優先で、全てのノードを走査する
+Scalametaが提供する、`SyntacticDocument`, `SemanticDocument`に対する `collect` などの走査は、深さ優先で全てのノードを走査する
 
+<img width="25%" src="https://github.com/tkfmst/scalafix-rules/assets/8873008/6a43c442-f7ce-474f-b2da-b158fd115a0b" alt="Depth-first-tree" />
+
+走査順序
+[出典](#license1)
+
+走査イメージ
+<img width="20%" src="https://github.com/tkfmst/scalafix-rules/assets/8873008/4a11de90-6a62-43a6-b8e5-c42918789204" alt="Depthfirst" />
+
+[出典](#license2)
 
 ## 注釈
 
-1. <a href="https://de.wikipedia.org/wiki/Benutzer:Derwok" class="extiw" title="de:Benutzer:Derwok">Wolfram Esser</a> - Copied over from german Wikipedia where it was saved under the name Tiefensuche.png. The original text for the picture was:Beschreibung:Tiefensuche: Beispielbaum mit Reihenfolge, in der die Baumknoten besucht werdenQuelle:Eigene ZeichnungErsteller:<a href="https://de.wikipedia.org/wiki/Benutzer:Derwok" class="extiw" title="de:Benutzer:Derwok">Wolfram Esser</a>Copyright Status:GNU Freie Dokumentationslizenz, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC 表示-継承 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=354665">リンク</a>による
-2. <a href="http://www.gnu.org/licenses/old-licenses/fdl-1.2.html" title="GNU Free Documentation License 1.2">GFDL 1.2</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=300128">リンク</a>
+
+<ol>
+    <li id="license1"><a href="https://de.wikipedia.org/wiki/Benutzer:Derwok" class="extiw" title="de:Benutzer:Derwok">Wolfram Esser</a> - Copied over from german Wikipedia where it was saved under the name Tiefensuche.png. The original text for the picture was:Beschreibung:Tiefensuche: Beispielbaum mit Reihenfolge, in der die Baumknoten besucht werdenQuelle:Eigene ZeichnungErsteller:<a href="https://de.wikipedia.org/wiki/Benutzer:Derwok" class="extiw" title="de:Benutzer:Derwok">Wolfram Esser</a>Copyright Status:GNU Freie Dokumentationslizenz, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC 表示-継承 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=354665">リンク</a>による</li>
+    <li id="license2"><a href="http://www.gnu.org/licenses/old-licenses/fdl-1.2.html" title="GNU Free Documentation License 1.2">GFDL 1.2</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=300128">リンク</a></li>
+</ol>
